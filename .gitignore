@@ -1,0 +1,11 @@
+node_modules/
+dist/
+android/
+.vite/
+*.keystore
+*.jks
+*.apk
+.DS_Store
+Thumbs.db
+backups/
+

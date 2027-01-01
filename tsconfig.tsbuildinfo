@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/recommendtab.tsx","./src/components/reportstab.tsx","./src/components/settingstab.tsx","./src/components/todaytab.tsx","./src/data/foods.ts","./src/engine/nutrition.test.ts","./src/engine/nutrition.ts","./src/storage/storage.ts"],"version":"5.8.3"}
